@@ -1,0 +1,6 @@
+# Build output (recreate with build.ps1)
+bin/
+src/FolderPop.ico
+
+# Your own app folders (personal shortcuts)
+Folders/
